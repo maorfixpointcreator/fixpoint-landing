@@ -4,7 +4,7 @@ export default function Page() {
     <main className="container">
       <header className="header">
         <div className="brand">
-          <span className="dot" />
+          <img src="/fixpoint-logo.svg" alt="FIXPOINT" />
           <h1>FIXPOINT</h1>
         </div>
         <nav className="nav">
